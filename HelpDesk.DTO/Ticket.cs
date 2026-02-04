@@ -9,6 +9,8 @@ namespace HelpDesk.DTO
     public class Ticket
     {
         public int Id { get; set; }
+        public int CategoryId { get; set; }
+        public int AssignedEmployeeId { get; set; }
         public string IssueTitle { get; set; }
         public string Description { get; set; }
         public string Category { get; set; }

@@ -34,7 +34,7 @@ namespace HelpDesk.BLL
             return ValidateAndSave(ticket, isUpdate: false);
         }
 
-        public (bool isOk, string message) Update(Ticket updated)
+        public (bool isOk, string message) Update(Model.Ticket updated)
         {
             var existing = _ticketRepository.GetById(updated.Id);
             if (existing == null)
@@ -77,7 +77,7 @@ namespace HelpDesk.BLL
             return (true, "All tickets deleted successfully.");
         }
 
-        }
+        
 
         private (bool isOk, string message) ValidateAndSave(Model.Ticket ticket, bool isUpdate)
         {

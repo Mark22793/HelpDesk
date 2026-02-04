@@ -350,6 +350,7 @@ namespace HelpDesk.UI
             // cmbFilterStatus
             // 
             cmbFilterStatus.FormattingEnabled = true;
+            cmbFilterStatus.Items.AddRange(new object[] { "New", "In Progress", "Resolved", "Closed" });
             cmbFilterStatus.Location = new Point(141, 38);
             cmbFilterStatus.Margin = new Padding(2);
             cmbFilterStatus.Name = "cmbFilterStatus";
@@ -369,6 +370,7 @@ namespace HelpDesk.UI
             // cmbFilterCategory
             // 
             cmbFilterCategory.FormattingEnabled = true;
+            cmbFilterCategory.Items.AddRange(new object[] { "Hardware", "Software", "Network", "Account Access ", "Others" });
             cmbFilterCategory.Location = new Point(10, 38);
             cmbFilterCategory.Margin = new Padding(2);
             cmbFilterCategory.Name = "cmbFilterCategory";
@@ -445,7 +447,7 @@ namespace HelpDesk.UI
             PerformLayout();
         }
 
-        
+
 
         #endregion
 

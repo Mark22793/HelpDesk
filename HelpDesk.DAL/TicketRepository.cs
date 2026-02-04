@@ -109,5 +109,9 @@ namespace HelpDesk.DAL
             _context.Tickets.Remove(ticket);
         }
 
+        public Ticket Get(int id)
+        {
+            throw new NotImplementedException();
+        }
     }
 }

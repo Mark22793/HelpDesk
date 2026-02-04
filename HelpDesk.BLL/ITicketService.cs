@@ -10,11 +10,14 @@ namespace HelpDesk.BLL
 {
     public interface ITicketService
     {
-        List<DTO.Ticket> GetAll(string? status, int? categoryId, string? keyword);
-        
-        (bool isOk, string message) Add(Model.Ticket ticket);
-        (bool isOk, string message) Update(Model.Ticket ticket);
-        (bool isOk, string message) Delete(int ticketId);
+        List<HelpDesk.DTO.Ticket> GetAll(string? status, int? category, string? keyword);
+
+        (bool isOk, string message) Add(HelpDesk.Model.Ticket ticket);
+
+        // ✅ THIS MUST MATCH EXACTLY
+        (bool isOk, string message) Update(HelpDesk.Model.Ticket ticket);
+
+        (bool isOk, string message) Delete(int id);
         (bool isOk, string message) DeleteAll();
     }
 }
